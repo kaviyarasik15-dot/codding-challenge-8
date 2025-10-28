@@ -1,0 +1,60 @@
+.box{
+    background-color: aquamarine;
+}
+.card-title{
+    color:red;
+    display: flex;
+    justify-content: center;
+}
+.card{
+    position: absolute;
+    right:200px;
+    left:600px;
+    top: 200px;
+    align-items: center;
+    height:500px;
+    background-color:antiquewhite;
+    border-color: aliceblue;
+    border-radius: 20px;
+}
+.card-text{
+    padding-top: 20px;
+    text-align: center;
+}
+.name{
+    padding-left: 5px;
+    text-align: center;
+}
+.name input{
+    height: 40px;
+    border-radius: 5px;
+    border-color:grey;
+
+}
+span{
+    padding-left: 25px;
+}
+textarea{
+    width:390px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.star{
+    padding-top: 30px;
+    text-align: center;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    left:200px;
+    bottom: 40px;
+}
+.input-group{
+    padding-top: 20px;
+    justify-content: center;
+}
+.btn {
+
+}
